@@ -1333,7 +1333,6 @@ INIA A80101,22,    ROLL
 INIA A80401,22,    ROLL
 INIA A82801,22,    ROLL
 INIA A82803,22,    ROLL
-KARUNA 205003,22,    ROLL
 KARUNA A69101,22,    ROLL
 TEXTURED VIBES A77901,22,    ROLL
 TEXTURED VIBES A77903,22,    ROLL
@@ -1359,6 +1358,7 @@ CIARA A63003,20,    ROLL
 INIA A78802,20,    ROLL
 INIA A78903,20,    ROLL
 KARUNA 205001,20,    ROLL
+KARUNA 205003,20,    ROLL
 KARUNA A69001,20,    ROLL
 ASPERIA A58703,19,    ROLL
 CIARA A53703,19,    ROLL
@@ -1450,7 +1450,6 @@ ASPERIA / OROM 2 A51518,11,    ROLL
 CIARA A62901,11,    ROLL
 CIARA A62904,11,    ROLL
 CIARA A63101,11,    ROLL
-INIA A71013,11,    ROLL
 KARUNA A71201,11,    ROLL
 NOMAD  170805,11,    ROLL
 NOMAD  A50101,11,    ROLL
@@ -1483,6 +1482,7 @@ CIARA A63402,9,    ROLL
 CIARA A63501,9,    ROLL
 CIARA A64101,9,    ROLL
 CIARA A64103,9,    ROLL
+INIA A71013,9,    ROLL
 INIA A80102,9,    ROLL
 JF 3001,9,    ROLL
 JF / CIARA 1213,9,    ROLL
@@ -1507,7 +1507,6 @@ ASPERIA A54901,7,    ROLL
 ASPERIA A56201,7,    ROLL
 ASPERIA A58101,7,    ROLL
 ASPERIA / OROM 2 A51515,7,    ROLL
-ASPERIA / OROM 2 A51517,7,    ROLL
 CIARA A53705,7,    ROLL
 CIARA A53710,7,    ROLL
 CIARA A62803,7,    ROLL
@@ -1561,6 +1560,7 @@ OROM 2 MURAL A53501,5,    ROLL
 OROM 2 MURAL A73601,5,    ROLL
 TEXTURED VIBES A78302,5,    ROLL
 ASPERIA A55402,4,    ROLL
+ASPERIA / OROM 2 A51517,4,    ROLL
 JF 1302 / NOMAD PP1102,4,    ROLL
 KARUNA A67603,4,    ROLL
 OROM 2 MURAL 203801,4,    ROLL
@@ -1606,11 +1606,11 @@ OROM 2 MURAL A73301,1,    ROLL
          Beta 1104-3,243,    ROLL
          Enigma EN-1037,234,    ROLL
          Beta 1113-4,232,    ROLL
-         Alfa Roll 3701-4,227,    ROLL
          Beta 1101-3,227,    ROLL
          Enigma EN-1028,223,    ROLL
          Berkeley 83-4161,221,    Panel
          F-ST5003,220,    ROLL
+         Alfa Roll 3701-4,216,    ROLL
          Alfa Roll 3707-3,216,    ROLL
          Golden Dynasty Roll-2921003,214,    ROLL
          Golden Dynasty Roll-2921007,211,    ROLL
@@ -1774,7 +1774,6 @@ OROM 2 MURAL A73301,1,    ROLL
          F-ST4005,106,    ROLL
          SG-LA2003,106,    ROLL
          PT-AS7205,105,    ROLL
-         PT-VE8405,105,    ROLL
          F-KA6004,105,    ROLL
          F-IN5004,105,    ROLL
          SP-LB7006,104,    ROLL
@@ -1796,7 +1795,6 @@ OROM 2 MURAL A73301,1,    ROLL
          Vision Roll 65-50303,102,    ROLL
          PT-VE8108,101,    ROLL
          F-MI3003,101,    ROLL
-         PT-AS6407,101,    ROLL
          F-ST2005,100,    ROLL
          EL3736,100,    ROLL
          NR-139,100,    ROLL
@@ -1809,7 +1807,6 @@ OROM 2 MURAL A73301,1,    ROLL
          F-ST8003,99,    ROLL
          F-DH7006,99,    ROLL
          PT-AS5105,99,    ROLL
-         Alfa Roll 3711-2,98,    ROLL
          PT-VE8706,98,    ROLL
          PT-VE12507,98,    ROLL
          F-MI7006,98,    ROLL
@@ -1818,6 +1815,7 @@ OROM 2 MURAL A73301,1,    ROLL
          PT-VE13507,97,    ROLL
          SIP-D-13,97,    ROLL
          SP-VE6205,97,    ROLL
+         PT-AS6407,97,    ROLL
          SP-VE5205,97,    ROLL
          SP-VE5206,97,    ROLL
          Alfa Roll 3704-8,96,    ROLL
@@ -1843,6 +1841,7 @@ OROM 2 MURAL A73301,1,    ROLL
          F-FT6005,95,    ROLL
          CAS103,95,    ROLL
          SG-LA4006,95,    ROLL
+         Alfa Roll 3711-2,94,    ROLL
          PT-AS8610,94,    ROLL
          PT-VE9204,94,    ROLL
          F-FL4001,94,    ROLL
@@ -1853,6 +1852,7 @@ OROM 2 MURAL A73301,1,    ROLL
          SP-DG2004,94,    ROLL
          Stardust Roll-9220632,94,    ROLL
          Tanishq Wallpaper Roll-TQ3065,94,    ROLL
+         PT-VE8405,93,    ROLL
          F-KA2002,93,    ROLL
          PT-AS10306,93,    ROLL
          Beta 1101-1,93,    ROLL
@@ -2002,12 +2002,12 @@ OROM 2 MURAL A73301,1,    ROLL
          F-FV2002,77,    ROLL
          F-FV2003,77,    ROLL
          SP-SA5002,77,    ROLL
-         Tanishq Wallpaper Roll-TQ3063,77,    ROLL
          SP-SF1001,76,    ROLL
          PT-VE13406,76,    ROLL
          F-BV2001,76,    ROLL
          PT-VE11402,76,    ROLL
          F-WI4006,76,    ROLL
+         Tanishq Wallpaper Roll-TQ3063,76,    ROLL
          F-FE3002,76,    ROLL
          F-DJ6002,75,    ROLL
          Beta 1109-1,75,    ROLL
@@ -2142,7 +2142,6 @@ OROM 2 MURAL A73301,1,    ROLL
          Tanishq Wallpaper Roll-TQ3011,64,    ROLL
          Tanishq Wallpaper Roll-TQ3052,64,    ROLL
          Tanishq Wallpaper Roll-TQ3076,64,    ROLL
-         Alfa Roll 3710-3,63,    ROLL
          SP-BS6001,63,    ROLL
          F-HM3006,63,    ROLL
          F-RE1011,63,    ROLL
@@ -2164,6 +2163,7 @@ OROM 2 MURAL A73301,1,    ROLL
          SP-SF3003,63,    ROLL
          SP-DG7007,63,    ROLL
          PT-VE14706,63,    ROLL
+         Alfa Roll 3710-3,62,    ROLL
          Alfa Roll 3717-2,62,    ROLL
          F-CA5004,62,    ROLL
          F-MI6002,62,    ROLL
@@ -2447,7 +2447,6 @@ OROM 2 MURAL A73301,1,    ROLL
          Vision Roll MR643731,51,    ROLL
          Vivid Wallpaper Roll-32203,51,    ROLL
          Waves Roll Wav-118,51,    ROLL
-         Alfa Roll 3708-3,50,    ROLL
          Alfa Roll 3710-4,50,    ROLL
          SG-LA4002,50,    ROLL
          SG-KR1304,50,    ROLL
@@ -2478,7 +2477,6 @@ OROM 2 MURAL A73301,1,    ROLL
          Nature 2 Wallpaper Roll 160552,50,    ROLL
          F-FE1006,50,    ROLL
          PT-AS6505,50,    ROLL
-         PT-VE8606,50,    ROLL
          SP-LB7001,50,    ROLL
          SP-NL3002,50,    ROLL
          Terra-43870,50,    ROLL
@@ -2522,6 +2520,7 @@ OROM 2 MURAL A73301,1,    ROLL
          SP-HA3003,49,    ROLL
          SP-SP2001,49,    ROLL
          SG-LA4004,49,    ROLL
+         Alfa Roll 3708-3,48,    ROLL
          Alfa Roll 3714-4,48,    ROLL
          CE-B-13,48,    ROLL
          F-OR6006,48,    ROLL
@@ -2702,6 +2701,7 @@ OROM 2 MURAL A73301,1,    ROLL
          PT-AS8503,43,    ROLL
          SG-SL3004,43,    ROLL
          PT-VE9105,43,    ROLL
+         PT-VE8606,43,    ROLL
          SP-NL6003,43,    ROLL
          Vivid Wallpaper Roll-32404,43,    ROLL
          SP-AR1004,43,    ROLL
@@ -3369,7 +3369,6 @@ OROM 2 MURAL A73301,1,    ROLL
          SG-GG5005,21,    ROLL
          Terra-43800,21,    ROLL
          Terra-43801,21,    ROLL
-         TOP STRIPE-38419,21,    ROLL
          TOP STRIPE-38435,21,    ROLL
          SP-LB6006,20,    ROLL
          SP-VE5606,20,    ROLL
@@ -3421,6 +3420,7 @@ OROM 2 MURAL A73301,1,    ROLL
          Terra-43828,19,    ROLL
          Terra-43853,19,    ROLL
          TOP STRIPE-38417,19,    ROLL
+         TOP STRIPE-38419,19,    ROLL
          TOP STRIPE-38425,19,    ROLL
          TOP STRIPE-38439,19,    ROLL
          F-BV3003,19,    ROLL
@@ -3643,6 +3643,7 @@ OROM 2 MURAL A73301,1,    ROLL
          Vivid Wallpaper Roll-32104,11,    ROLL
          Berkeley 207.01,10.7,    METRE
          Berkeley 207.03,10.69,    METRE
+         Alfa Roll 3716-2,10,    ROLL
          Atelier Wallpaper Catalogue,10,    Nos
          AURORA Wallpaper Catalogue,10,    Nos
          Baroque Wallpaper Catalogue,10,    Nos
@@ -3810,7 +3811,6 @@ OROM 2 MURAL A73301,1,    ROLL
          Vision Roll AD642833,6,    ROLL
          Vivid Wallpaper Roll-32002,6,    ROLL
          Berkeley 207.02,5.91,    METRE
-         Alfa Roll 3716-2,5,    ROLL
          Alfa Roll 3719-3,5,    ROLL
          SP-AS6006,5,    ROLL
          Beta 1111-1,5,    ROLL
