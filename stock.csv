@@ -1616,7 +1616,7 @@ OROM 2 MURAL A52301,1,    ROLL
 OROM 2 MURAL A56702,1,    ROLL
 OROM 2 MURAL A60701,1,    ROLL
 OROM 2 MURAL A73301,1,    ROLL
-         Beta 1104-5,505,    ROLL
+         Beta 1104-5,485,    ROLL
          Alfa Roll 3701-2,469,    ROLL
          Beta 1113-2,337,    ROLL
          Enigma EN-1034,337,    ROLL
@@ -1677,12 +1677,12 @@ OROM 2 MURAL A73301,1,    ROLL
          SP-VE6204,138,    ROLL
          Golden Dynasty Roll-2920705,138,    ROLL
          SP-LB1003,137,    ROLL
-         Alfa Roll 3701-4,136,    ROLL
          F-FE7005,136,    ROLL
          SP-LB5003,136,    ROLL
          SG-SL3002,135,    ROLL
          SP-SP2003,135,    ROLL
          SP-PV4006,135,    ROLL
+         Alfa Roll 3701-4,134,    ROLL
          PT-VE12501,134,    ROLL
          NR-130,134,    ROLL
          Enigma EN-1041,133,    ROLL
@@ -1821,7 +1821,6 @@ OROM 2 MURAL A73301,1,    ROLL
          F-MI3003,101,    ROLL
          F-ST2005,100,    ROLL
          F-FG8012,100,    ROLL
-         TOP STRIPE CATLOG -80216,100,    PCS
          F-MI7003,99,    ROLL
          EL3732,99,    ROLL
          EL3748,99,    ROLL
@@ -1829,6 +1828,7 @@ OROM 2 MURAL A73301,1,    ROLL
          F-ST8003,99,    ROLL
          F-DH7006,99,    ROLL
          PT-AS5105,99,    ROLL
+         TOP STRIPE CATLOG -80216,99,    PCS
          PT-VE8706,98,    ROLL
          PT-VE12507,98,    ROLL
          F-MI7006,98,    ROLL
@@ -2409,7 +2409,6 @@ OROM 2 MURAL A73301,1,    ROLL
          Terra-43802,53,    ROLL
          TOP STRIPE-38454,53,    ROLL
          Alfa Roll 3702-2,52,    ROLL
-         Alfa Roll 3704-4,52,    ROLL
          PT-VE13103,52,    ROLL
          Bumble Bee Roll F-MD10004,52,    ROLL
          PT-AS7206,52,    ROLL
@@ -2671,6 +2670,7 @@ OROM 2 MURAL A73301,1,    ROLL
          Waves Roll Wav-105,45,    ROLL
          Waves Roll Wav-130,45,    ROLL
          PT-AS6504,45,    ROLL
+         Alfa Roll 3704-4,44,    ROLL
          SP-AN6004,44,    ROLL
          SP-AN7002,44,    ROLL
          PT-VE9602,44,    ROLL
@@ -2694,7 +2694,6 @@ OROM 2 MURAL A73301,1,    ROLL
          SP-VE6104,44,    ROLL
          Vision Roll MR643723,44,    ROLL
          Utterance BX-VT51511,43.056,    Sq Ft
-         Alfa Roll 3704-3,43,    ROLL
          F-ST3002,43,    ROLL
          F-SY4001,43,    ROLL
          PT-AS8104,43,    ROLL
@@ -2762,6 +2761,7 @@ OROM 2 MURAL A73301,1,    ROLL
          SP-DG6005,42,    ROLL
          Vivid Wallpaper Roll-33004,42,    ROLL
          Alfa Roll 3700-5,41,    ROLL
+         Alfa Roll 3704-3,41,    ROLL
          SP-VE5305,41,    ROLL
          F-RE4002,41,    ROLL
          F-HM7004,41,    ROLL
